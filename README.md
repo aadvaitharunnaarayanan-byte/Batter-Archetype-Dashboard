@@ -4,7 +4,7 @@ Cricket analysts and commentators often classify batters as anchors, finishers, 
 
 This project uses Machine Learning to automatically identify batting archetypes and discover statistically similar players based on their scoring behavior.
 
-The goal is to allow data—not human judgment—to define batting identities.
+The goal is to allow data; not human judgment, to define batting identities.
 
 
 PART 2: Explanation
