@@ -1,4 +1,5 @@
 PART 1: Introduction
+
 Cricket analysts and commentators often classify batters as anchors, finishers, or aggressors. However, these labels are usually subjective and based on observation.
 
 This project uses Machine Learning to automatically identify batting archetypes and discover statistically similar players based on their scoring behavior.
@@ -7,6 +8,7 @@ The goal is to allow data—not human judgment—to define batting identities.
 
 
 PART 2: Explanation
+
 The project applies unsupervised machine learning techniques to classify IPL batters based on their playing styles.
 
 Features used include:
@@ -27,6 +29,7 @@ This creates a player profiling system capable of identifying hidden batting pat
 
 
 PART 3: Outcome
+
 The project successfully:
 - Identified hidden batting archetypes using machine learning.
 - Discovered statistically similar players through recommendation modeling.
@@ -38,6 +41,7 @@ The analysis revealed that batting styles emerge naturally from performance data
 
 
 PART 4: Conclusion
+
 The Batter Archetype Clustering Project demonstrates how machine learning can uncover hidden patterns in player behavior.
 
 Instead of evaluating players solely through runs and strike rates, the project models complete batting identities using multidimensional performance data.
